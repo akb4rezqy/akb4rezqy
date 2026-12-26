@@ -17,7 +17,3 @@
   <a href="https://github.com/akb4rezqy/supabase-keep-alive"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-supabase-keep-alive-dark.svg" /><img src="./assets/repo-supabase-keep-alive-light.svg" width="400" alt="supabase-keep-alive" /></picture></a>
   <a href="https://github.com/akb4rezqy/github-account-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-github-account-manager-dark.svg" /><img src="./assets/repo-github-account-manager-light.svg" width="400" alt="github-account-manager" /></picture></a>
 </p>
-
-<p align="center">
-  <sub>Design © 2026 <a href="https://github.com/akb4rezqy">4KBZQ</a>, licensed under <a href="./LICENSE">CC BY 4.0</a>. Free to reuse, <a href="./NOTICE.md">credit required</a>.</sub>
-</p>
