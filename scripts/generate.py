@@ -1,10 +1,15 @@
-"""Builds the profile images in assets/ from live GitHub data. Standard library only."""
+"""Builds the profile images in assets/ from live GitHub data. Standard library only.
+
+Copyright (c) 2026 4KBZQ (https://github.com/akb4rezqy)
+Licensed under CC BY 4.0. If you reuse or adapt this, credit is required: see NOTICE.md.
+"""
 import json, os, random, sys, textwrap, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from html import escape
 
 USER = "akb4rezqy"
 REPOS = ["unidrive", "voidfs", "supabase-keep-alive", "github-account-manager"]  # edit to change the cards
+CREDIT = "Design by 4KBZQ (https://github.com/akb4rezqy), CC BY 4.0. Credit required."
 OUT = os.path.join(os.path.dirname(__file__), "..", "assets")
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 THEMES = {
@@ -93,7 +98,7 @@ def span(s):
 
 
 def svg(w, h, t, label, body, css=""):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(label)}">'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(label)}"><!-- {CREDIT} -->'
             f'<style>text{{font-family:{FONT}}}{css}{STILL}</style>'
             f'<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="{t["bg"][0]}"/><stop offset=".55" stop-color="{t["bg"][1]}"/><stop offset="1" stop-color="{t["bg"][2]}"/></linearGradient>'
             f'<radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="{w}" cy="0" r="{w*.45:.0f}"><stop stop-color="{t["glow"]}" stop-opacity=".45"/><stop offset="1" stop-color="{t["glow"]}" stop-opacity="0"/></radialGradient></defs>'
